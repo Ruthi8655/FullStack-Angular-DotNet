@@ -1,0 +1,70 @@
+<div class="admin-page p-4" style="direction: rtl;">
+  <div class="container">
+    <header class="page-header mb-4">
+      <h1 class="fw-bold">ניהול תורמים</h1>
+    </header>
+
+    <div class="add-card card shadow-sm mb-4 border-0">
+      <div class="card-body bg-light rounded">
+        <h5 class="card-title mb-3">{{ newDonor.id ? 'עריכת תורם' : 'הוספת תורם חדש' }}</h5>
+        <div class="row g-3">
+          <div class="col-md-2">
+            <input type="text" class="form-control" [(ngModel)]="newDonor.firstName" placeholder="שם פרטי *">
+          </div>
+          <div class="col-md-2">
+            <input type="text" class="form-control" [(ngModel)]="newDonor.lastName" placeholder="שם משפחה">
+          </div>
+          <div class="col-md-3">
+            <input type="email" class="form-control" [(ngModel)]="newDonor.email" placeholder="אימייל *">
+          </div>
+          <div class="col-md-2">
+            <input type="text" class="form-control" [(ngModel)]="newDonor.phone" placeholder="טלפון">
+          </div>
+          <div class="col-md-2">
+            <input type="text" class="form-control" [(ngModel)]="newDonor.logoURL" placeholder="שם הלוגו (intel.png)">
+          </div>
+          <div class="col-md-1">
+            <button class="btn" [ngClass]="newDonor.id ? 'btn-primary' : 'btn-success'" (click)="saveDonor()">
+              {{ newDonor.id ? 'שמור' : 'הוסף' }}
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="table-responsive card shadow-sm border-0">
+      <table class="table table-hover mb-0">
+        <thead class="table-dark">
+          <tr>
+            <th>ID</th>
+            <th>לוגו</th>
+            <th>שם מלא</th>
+            <th>אימייל</th>
+            <th>טלפון</th>
+            <th class="text-center">פעולות</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let donor of donors$ | async; trackBy: trackByDonorId">
+            <td>{{ donor.id }}</td>
+            <td>
+              <img *ngIf="donor.logoURL" [src]="'assets/images/' + donor.logoURL" 
+                   style="width: 30px; height: 30px; object-fit: contain;" class="rounded border">
+            </td>
+            <td><strong>{{ donor.firstName }} {{ donor.lastName }}</strong></td>
+            <td>{{ donor.email }}</td>
+            <td>{{ donor.phone }}</td>
+            <td class="text-center">
+              <button class="btn btn-sm btn-outline-primary me-2" (click)="editDonor(donor)">
+                <i class="bi bi-pencil"></i> עריכה
+              </button>
+              <button class="btn btn-sm btn-outline-danger" (click)="deleteDonor(donor.id)">
+                <i class="bi bi-trash"></i> מחיקה
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,51 @@
+<div class="donors-page py-5" style="direction: rtl;">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h1 class="display-4 fw-bold">נבחרת התורמים שלנו</h1>
+      <p class="lead text-muted">בזכותם כל זה קורה. הכירו את האנשים והעסקים שפותחים את הלב.</p>
+      <div class="divider mx-auto" style="width: 60px; height: 4px; background-color: #0d6efd; border-radius: 2px;"></div>
+    </div>
+
+    <ng-container *ngIf="donors$ | async as donors; else loadingTemplate">
+      <div class="row g-4">
+        <div class="col-md-4 col-lg-3" *ngFor="let donor of donors">
+          <div class="donor-card shadow-sm h-100 border-0 card">
+            <div class="card-body text-center p-4">
+              
+              <div class="avatar-circle mb-3 overflow-hidden d-flex align-items-center justify-content-center bg-white border mx-auto" 
+                   style="width: 80px; height: 80px; border-radius: 50%;">
+                <img *ngIf="donor.logoURL" [src]="'assets/images/' + donor.logoURL" 
+                     [alt]="donor.firstName" 
+                     style="width: 100%; height: 100%; object-fit: contain; padding: 10px;">
+                <span *ngIf="!donor.logoURL" class="fw-bold text-primary fs-4">
+                  {{ donor.firstName[0] }}{{ donor.lastName[0] }}
+                </span>
+              </div>
+
+              <h5 class="donor-name mb-1 fw-bold">{{ donor.firstName }} {{ donor.lastName }}</h5>
+              <p class="donor-role text-primary small mb-3">שותף לדרך</p>
+              <hr class="opacity-10">
+              
+              <div class="donor-info small text-muted">
+                <div class="mb-1 text-truncate">
+                  <i class="bi bi-envelope me-2"></i> {{ donor.email }}
+                </div>
+                <div *ngIf="donor.phone">
+                  <i class="bi bi-telephone me-2"></i> {{ donor.phone }}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </ng-container>
+
+    <ng-template #loadingTemplate>
+      <div class="text-center py-5">
+        <div class="spinner-border text-primary" role="status">
+          <span class="visually-hidden">טוען...</span>
+        </div>
+      </div>
+    </ng-template>
+  </div>
+</div>

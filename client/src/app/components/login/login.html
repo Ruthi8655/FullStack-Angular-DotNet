@@ -1,0 +1,29 @@
+<form (ngSubmit)="onLogin()"> <div class="form-floating mb-3">
+    <input 
+      type="email" 
+      class="form-control" 
+      id="loginEmail" 
+      name="email"
+      [(ngModel)]="loginData.Email" 
+      placeholder="name@example.com">
+    <label for="loginEmail">כתובת אימייל</label>
+  </div>
+  
+  <div class="form-floating mb-3">
+    <input 
+      type="password" 
+      class="form-control" 
+      id="loginPass" 
+      name="password"
+      [(ngModel)]="loginData.Password" 
+      placeholder="Password">
+    <label for="loginPass">סיסמה</label>
+  </div>
+
+  <button type="submit" class="btn-auth">התחברות למערכת</button>
+
+  <div class="auth-footer">
+    <span>עדיין אין לכם חשבון?</span>
+    <a routerLink="/register"> הירשמו כאן</a>
+  </div>
+</form>

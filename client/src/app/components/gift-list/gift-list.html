@@ -1,0 +1,53 @@
+<div class="container mt-5">
+<div class="row mb-5 justify-content-center">
+<div class="col-md-10 col-lg-8">
+<div class="search-glass-container d-flex gap-3 p-3" style="background: white; border-radius: 50px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+<input [(ngModel)]="filterName" (input)="onFilterChange()" placeholder="חפש מתנה..." class="form-control border-0">
+<input [(ngModel)]="filterDonor" (input)="onFilterChange()" placeholder="סינון לפי תורם" class="form-control border-0">
+</div>
+</div>
+</div>
+
+<div class="row g-4">
+<div class="col-xl-3 col-lg-4 col-md-6" *ngFor="let gift of gifts$ | async">
+<div class="luxury-card" style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.05); transition: transform 0.3s;">
+
+    <div class="image-square-wrapper" style="position: relative; aspect-ratio: 1/1; overflow: hidden; background: #f8f9fa;">
+      <img [src]="gift.imageURL" 
+           style="width: 100%; height: 100%; object-fit: cover;"
+           onerror="this.src='assets/images/no-image.png'">
+      
+      <div class="price-tag" style="position: absolute; top: 15px; right: 15px; background: rgba(26, 26, 26, 0.8); color: white; padding: 5px 15px; border-radius: 10px; font-weight: bold; backdrop-filter: blur(5px);">
+        {{ gift.price }} ₪
+      </div>
+
+      <div style="position: absolute; bottom: 10px; left: 10px; background: rgba(13, 110, 253, 0.9); color: white; padding: 2px 10px; border-radius: 20px; font-size: 0.8rem; font-weight: 600;">
+        <i class="bi bi-people-fill"></i> {{ gift.purchasersCount || 0 }} :רוכשים
+      </div>
+    </div>
+    
+<div class="card-body p-3 text-center">
+  <h5 class="fw-bold mb-1">{{ gift.name }}</h5>
+  
+  <div class="mb-2">
+    <span class="badge bg-light text-dark border" style="font-size: 0.75rem;">
+      {{ gift.caregory }}
+    </span>
+  </div>
+
+  <p class="text-muted small mb-3">
+    <i class="bi bi-gift me-1"></i>
+    באדיבות: <strong>{{ gift.donorName }}</strong>
+  </p>
+
+  <div class="d-grid">
+    <button (click)="buyCard(gift.id)" class="btn btn-outline-primary rounded-pill btn-sm">
+      הוספה לסל
+    </button>
+  </div>
+</div>
+
+  </div>
+</div>
+</div>
+</div>

@@ -1,0 +1,106 @@
+.luxury-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  transition: all 0.4s ease;
+  border: 1px solid rgba(0,0,0,0.03);
+  height: 100%;
+
+  &:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    
+    .gift-img-main {
+      transform: scale(1.1);
+    }
+    
+    .hover-content {
+      opacity: 1;
+    }
+  }
+}
+
+.image-square-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1; // הופך את זה לריבוע מושלם!
+  overflow: hidden;
+  background: #f8f9fa;
+
+  .gift-img-main {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; // מוודא שהתמונה לא תימרח
+    transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+  }
+}
+
+.price-overlay {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(5px);
+  padding: 5px 15px;
+  border-radius: 30px;
+  font-weight: 800;
+  color: #1a1a1a;
+  font-size: 1.1rem;
+  z-index: 2;
+}
+
+.hover-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 3;
+}
+
+.gift-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #2d3436;
+}
+
+.donor-tag {
+  font-size: 0.85rem;
+  color: #c5a059; // צבע זהב יוקרתי
+  font-weight: 600;
+  i { margin-left: 5px; }
+}
+
+.form-control-custom {
+  border: none;
+  padding: 15px 25px;
+  border-radius: 50px;
+  background: white;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  width: 100%;
+  &:focus {
+    outline: none;
+    box-shadow: 0 5px 20px rgba(197, 160, 89, 0.2);
+  }
+}
+
+.image-square-wrapper {
+position: relative;
+width: 100%;
+aspect-ratio: 1 / 1;
+overflow: hidden;
+}
+
+.gift-img-main {
+width: 100%;
+height: 100%;
+object-fit: cover;
+}

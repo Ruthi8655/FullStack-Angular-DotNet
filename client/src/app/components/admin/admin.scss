@@ -1,0 +1,153 @@
+/* גם ב-gift-list.scss וגם ב-admin.scss */
+.gift-image, .table-img {
+  width: 100%;
+  aspect-ratio: 1 / 1; /* שומר על ריבוע קבוע */
+  object-fit: cover;
+  background-color: #f0f0f0; /* צבע רקע אפור בהיר שמונע הבהוב לבן */
+  display: block;
+  image-rendering: -webkit-optimize-contrast; /* משפר חדות */
+}
+
+.image-wrapper {
+  height: 220px; /* גובה קשיח */
+  overflow: hidden;
+  background-color: #f0f0f0;
+}
+
+
+.admin-wrapper {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f7f6;
+  direction: rtl;
+}
+
+.admin-sidebar {
+  width: 260px;
+  background: #2c3e50;
+  color: white;
+  padding: 30px 20px;
+  position: fixed;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-main {
+  margin-right: 260px;
+  flex: 1;
+  padding: 40px;
+}
+
+.admin-nav a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  color: #bdc3c7;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.admin-nav a.active {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  border-radius: 10px;
+}
+
+.admin-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table th {
+  padding: 15px;
+  background: #f8f9fa;
+  text-align: right;
+}
+
+.admin-table td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+}
+
+.table-img {
+  width: 50px !important;
+  height: 50px !important;
+  border-radius: 8px;
+  object-fit: cover !important;
+  display: block;
+}
+
+.btn-add-gift {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-logout {
+  margin-top: auto;
+  border: 1px solid #e74c3c;
+  background: transparent;
+  color: #e74c3c;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-delete {
+  color: #e74c3c;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+.modal-backdrop {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5); /* רקע כהה שקוף */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 12px;
+  width: 400px;
+  max-width: 90%;
+}
+
+.modal-content {
+  border-radius: 20px;
+  border: none;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from { transform: translateY(-20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.form-label {
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.25 luxury rgba(13, 110, 253, 0.1);
+}

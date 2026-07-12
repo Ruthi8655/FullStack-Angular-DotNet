@@ -1,0 +1,183 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\New folder\\projectt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|f:\\new folder\\projectt\\projectt\\models\\gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|solutionrelative:projectt\\models\\gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|f:\\new folder\\projectt\\projectt\\dto\\giftdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|solutionrelative:projectt\\dto\\giftdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|f:\\new folder\\projectt\\projectt\\jwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|solutionrelative:projectt\\jwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|f:\\new folder\\projectt\\projectt\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|solutionrelative:projectt\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|f:\\new folder\\projectt\\projectt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|solutionrelative:projectt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|f:\\new folder\\projectt\\projectt\\dtoprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|solutionrelative:projectt\\dtoprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|f:\\new folder\\projectt\\projectt\\bll\\donorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|solutionrelative:projectt\\bll\\donorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|f:\\new folder\\projectt\\projectt\\bll\\giftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|solutionrelative:projectt\\bll\\giftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|f:\\new folder\\projectt\\projectt\\controllers\\giftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|solutionrelative:projectt\\controllers\\giftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|f:\\new folder\\projectt\\projectt\\bll\\interfaces\\igiftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{474B48B5-F4A5-4BCA-8DAB-FB14B6113572}|projectt\\projectt.csproj|solutionrelative:projectt\\bll\\interfaces\\igiftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Gift.cs",
+              "DocumentMoniker": "F:\\New folder\\projectt\\projectt\\Models\\Gift.cs",
+              "RelativeDocumentMoniker": "projectt\\Models\\Gift.cs",
+              "ToolTip": "F:\\New folder\\projectt\\projectt\\Models\\Gift.cs",
+              "RelativeToolTip": "projectt\\Models\\Gift.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T16:05:57.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GiftDTO.cs",
+              "DocumentMoniker": "F:\\New folder\\projectt\\projectt\\DTO\\GiftDTO.cs",
+              "RelativeDocumentMoniker": "projectt\\DTO\\GiftDTO.cs",
+              "ToolTip": "F:\\New folder\\projectt\\projectt\\DTO\\GiftDTO.cs",
+              "RelativeToolTip": "projectt\\DTO\\GiftDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T16:04:53.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JWT.cs",
+              "DocumentMoniker": "F:\\New folder\\projectt\\projectt\\JWT.cs",
+              "RelativeDocumentMoniker": "projectt\\JWT.cs",
+              "ToolTip": "F:\\New folder\\projectt\\projectt\\JWT.cs",
+              "RelativeToolTip": "projectt\\JWT.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:52:27.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "F:\\New folder\\projectt\\projectt\\Models\\User.cs",
+              "RelativeDocumentMoniker": "projectt\\Models\\User.cs",
+              "ToolTip": "F:\\New folder\\projectt\\projectt\\Models\\User.cs",
+              "RelativeToolTip": "projectt\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:50:56.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\New folder\\projectt\\projectt\\Program.cs",
+              "RelativeDocumentMoniker": "projectt\\Program.cs",
+              "ToolTip": "F:\\New folder\\projectt\\projectt\\Program.cs",
+              "RelativeToolTip": "projectt\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:47:32.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DonorService.cs",
+              "DocumentMoniker": "F:\\New folder\\projectt\\projectt\\BLL\\DonorService.cs",
+              "RelativeDocumentMoniker": "projectt\\BLL\\DonorService.cs",
+              "ToolTip": "F:\\New folder\\projectt\\projectt\\BLL\\DonorService.cs",
+              "RelativeToolTip": "projectt\\BLL\\DonorService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswCYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:46:30.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DTOProfile.cs",
+              "DocumentMoniker": "F:\\New folder\\projectt\\projectt\\DTOProfile.cs",
+              "RelativeDocumentMoniker": "projectt\\DTOProfile.cs",
+              "ToolTip": "F:\\New folder\\projectt\\projectt\\DTOProfile.cs",
+              "RelativeToolTip": "projectt\\DTOProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:46:05.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GiftService.cs",
+              "DocumentMoniker": "F:\\New folder\\projectt\\projectt\\BLL\\GiftService.cs",
+              "RelativeDocumentMoniker": "projectt\\BLL\\GiftService.cs",
+              "ToolTip": "F:\\New folder\\projectt\\projectt\\BLL\\GiftService.cs",
+              "RelativeToolTip": "projectt\\BLL\\GiftService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAtwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:41:29.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IGiftService.cs",
+              "DocumentMoniker": "F:\\New folder\\projectt\\projectt\\BLL\\Interfaces\\IGiftService.cs",
+              "RelativeDocumentMoniker": "projectt\\BLL\\Interfaces\\IGiftService.cs",
+              "ToolTip": "F:\\New folder\\projectt\\projectt\\BLL\\Interfaces\\IGiftService.cs",
+              "RelativeToolTip": "projectt\\BLL\\Interfaces\\IGiftService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:40:35.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GiftController.cs",
+              "DocumentMoniker": "F:\\New folder\\projectt\\projectt\\Controllers\\GiftController.cs",
+              "RelativeDocumentMoniker": "projectt\\Controllers\\GiftController.cs",
+              "ToolTip": "F:\\New folder\\projectt\\projectt\\Controllers\\GiftController.cs",
+              "RelativeToolTip": "projectt\\Controllers\\GiftController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:39:41.045Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

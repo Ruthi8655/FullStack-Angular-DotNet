@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700;800&display=swap');
+
+:root {
+  --primary-gold: #c5a059;
+  --dark-luxury: #1a1a1a;
+  --soft-gray: #f8f9fa;
+  --glass: rgba(255, 255, 255, 0.8);
+}
+
+body {
+  font-family: 'Assistant', sans-serif !important;
+  background-color: #f4f4f7 !important;
+  color: var(--dark-luxury);
+  padding-top: 100px !important;
+  line-height: 1.6;
+}
+
+// עיצוב גלובלי לכפתורים שיראו יוקרתיים
+.btn-pill {
+  border-radius: 50px !important;
+  padding: 10px 25px !important;
+  font-weight: 600 !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}

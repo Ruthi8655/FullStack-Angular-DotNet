@@ -1,0 +1,146 @@
+.modern-nav {
+  background: rgba(255, 255, 255, 0.85); // אפקט זכוכית
+  backdrop-filter: blur(12px); // טשטוש הרקע
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  padding: 12px 0;
+  transition: all 0.3s ease;
+
+  .modern-nav {
+  background: white;
+  padding: 0.7rem 0;
+  
+  .logo-icon { font-size: 1.5rem; }
+  .logo-text { color: #2c3e50; letter-spacing: 1px; }
+
+  .nav-link {
+    color: #555;
+    font-weight: 500;
+    &:hover { color: #0d6efd; }
+  }
+
+  .btn-outline-primary {
+    border-width: 2px;
+    font-weight: 600;
+  }
+}
+
+/* ריווח בין האלמנטים ב-Navbar */
+.gap-3 { gap: 1rem !important; }
+
+  .logo-icon {
+    font-size: 1.8rem;
+  }
+
+  .logo-text {
+    font-size: 1.4rem;
+    color: #2c3e50;
+    letter-spacing: -0.5px;
+  }
+
+  // קישורי הניווט
+  .nav-link {
+    color: #636e72;
+    font-weight: 500;
+    font-size: 1.05rem;
+    transition: all 0.2s ease;
+    position: relative;
+
+    &:hover {
+      color: #4a69bd;
+    }
+
+    &.active-link {
+      color: #4a69bd;
+      font-weight: 700;
+
+      &::after {
+        content: '';
+        position: absolute;
+        bottom: -5px;
+        right: 15%;
+        width: 70%;
+        height: 3px;
+        background: #4a69bd;
+        border-radius: 10px;
+      }
+    }
+  }
+
+  // סל הקניות
+  .cart-wrapper {
+    position: relative;
+    font-size: 1.5rem;
+    color: #2c3e50;
+    transition: transform 0.2s;
+
+    &:hover {
+      transform: scale(1.1);
+      color: #4a69bd;
+    }
+
+    .cart-badge {
+      position: absolute;
+      top: -5px;
+      left: -10px;
+      background: #e17055;
+      color: white;
+      font-size: 0.75rem;
+      padding: 2px 7px;
+      border-radius: 50%;
+      font-weight: bold;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+  }
+
+  // כפתור התחברות
+  .btn-login-pill {
+    background: #4a69bd;
+    color: white;
+    border-radius: 50px;
+    font-weight: 600;
+    border: none;
+    box-shadow: 0 4px 15px rgba(74, 105, 189, 0.3);
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: #1e3799;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(74, 105, 189, 0.4);
+    }
+  }
+
+  .btn-logout-icon {
+    border: none;
+    background: #f1f2f6;
+    color: #ff7675;
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+
+    &:hover {
+      background: #ff7675;
+      color: white;
+    }
+  }
+}
+
+.nav-spacer {
+  height: 80px;
+}
+
+// התאמה למובייל
+@media (max-width: 991px) {
+  .nav-links-group {
+    padding: 20px 0;
+    text-align: center;
+  }
+  .nav-actions {
+    justify-content: center;
+    padding-bottom: 20px;
+  }
+}

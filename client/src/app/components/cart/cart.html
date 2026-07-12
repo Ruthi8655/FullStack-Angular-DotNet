@@ -1,0 +1,31 @@
+<div class="cart-page py-5" style="direction: rtl;"> <div class="container"> <header class="cart-header mb-4 d-flex justify-content-between align-items-center"> <h1 class="fw-bold">הסל שלי</h1> <span class="badge bg-primary fs-6" *ngIf="cartItems.length > 0">{{ cartItems.length }} פריטים</span> </header>
+
+<div *ngIf="!loading && cartItems.length === 0" class="empty-state text-center py-5">
+  <div class="display-1 text-muted mb-3">🛒</div>
+  <h2>עדיין לא בחרת אף כרטיס...</h2>
+  <p class="text-muted">המזל שלך מחכה לך בין המתנות!</p>
+  <a routerLink="/gifts" class="btn btn-outline-primary mt-3">לרשימת המתנות השווה ←</a>
+</div>
+
+<div *ngIf="cartItems.length > 0">
+  <div class="list-group mb-4">
+    <div *ngFor="let item of cartItems; trackBy: trackByCardId" class="list-group-item d-flex justify-content-between align-items-center shadow-sm mb-2 border-0 rounded">
+      <div class="details">
+        <h5 class="mb-0">{{ item.giftName || 'כרטיס הגרלה' }}</h5>
+        <span class="text-success fw-bold">{{ item.price }} ₪</span>
+      </div>
+<button class="btn btn-outline-danger btn-sm d-flex align-items-center gap-2" (click)="removeItem(item.id)">
+  <i class="bi bi-trash"></i>
+  <span>מחק</span>
+</button>
+    </div>
+  </div>
+   
+  <div class="summary card p-4 border-0 shadow-sm bg-white">
+    <div class="d-flex justify-content-between align-items-center">
+      <h3 class="mb-0">סה"כ לתשלום: <span class="text-primary">{{ getTotalPrice() }} ₪</span></h3>
+      <button (click)="confirmAll()" class="btn btn-primary btn-lg px-5 shadow">אישור רכישה סופית 🚀</button>
+    </div>
+  </div>
+</div>
+</div> </div>

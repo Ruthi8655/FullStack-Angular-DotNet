@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\projectt",
+    "\\projectt\\projectt",
+    "\\projectt\\projectt\\BLL",
+    "\\projectt\\projectt\\BLL\\Interfaces",
+    "\\projectt\\projectt\\Controllers",
+    "\\projectt\\projectt\\DAL",
+    "\\projectt\\projectt\\DAL\\Interface",
+    "\\projectt\\projectt\\DTO",
+    "\\projectt\\projectt\\Models"
+  ],
+  "PreviewInSolutionExplorer": false
+}

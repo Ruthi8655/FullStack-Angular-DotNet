@@ -1,0 +1,49 @@
+.auth-page-wrapper {
+  /* הבטחת תפיסת כל המסך */
+  position: fixed; // שינוי ל-fixed מבטיח שהרקע יכסה הכל גם אם הגלילה משתנה
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1; // שם את הרקע מאחורי הכל
+
+  /* הגדרת התמונה */
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+              url('https://images.unsplash.com/photo-1513151233558-d860c5398176?q=80&w=2070') no-repeat center center;
+  background-size: cover;
+  
+  /* סידור התוכן במרכז */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-y: auto; // מאפשר גלילה אם הטופס ארוך מדי
+}
+
+.auth-card {
+  position: relative;
+  z-index: 10; // מוודא שהכרטיס מעל הרקע
+  background: rgba(255, 255, 255, 0.98);
+  width: 100%;
+  max-width: 550px;
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+  margin: 20px; // רווח קטן מהקצוות במובייל
+}
+
+/* שאר ה-CSS (כפתורים, אייקונים וכו') נשאר כפי שהיה קודם */
+.icon-box-register {
+  width: 70px; height: 70px;
+  background: #27ae60; color: white;
+  border-radius: 20px; display: flex;
+  align-items: center; justify-content: center;
+  font-size: 2rem; margin: 0 auto 20px;
+  transform: rotate(5deg);
+}
+
+.btn-register-submit {
+  background: #27ae60; color: white;
+  padding: 14px; border: none; border-radius: 12px;
+  font-weight: 700; transition: all 0.3s;
+  &:hover { background: #219150; transform: translateY(-2px); }
+}
